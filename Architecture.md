@@ -2,31 +2,6 @@
 
 AvitoMiniApp follows a layered architecture pattern, separating concerns between UI, business logic, and data access.
 
-## Project Structure
-
-```
-AvitoMiniApp/
-├── Models/                 # Data models
-│   ├── User.cs            # User entity
-│   ├── Ad.cs              # Advertisement entity
-│   ├── Category.cs        # Category entity
-│   └── CompletedAd.cs     # Completed advertisement entity
-├── Services/              # Business logic and data access
-│   ├── DatabaseService.cs # Database connection management
-│   ├── AuthService.cs     # Authentication logic
-│   ├── AdService.cs       # Ad management operations
-│   ├── CategoryService.cs # Category operations
-│   └── CurrentUser.cs     # Current user session
-├── Views/                 # UI windows and controls
-│   ├── LoginWindow.xaml   # Login interface
-│   ├── MainWindow.xaml    # Main application window
-│   ├── AdEditWindow.xaml  # Ad creation/editing
-│   └── CompleteAdWindow.xaml # Complete ad dialog
-├── Properties/            # Application properties
-├── App.xaml              # Application entry point
-└── init.sql              # Database initialization script
-```
-
 ## Architecture Layers
 
 ### 1. Presentation Layer (Views)
